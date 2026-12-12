@@ -20,12 +20,12 @@ Estudiante de último semestre de **Bioingeniería en la Universidad de Antioqui
 
 ---
 
-### 🚀 Proyecto destacado: PISTA
+### 🚀 Proyecto destacado: [PISTA](https://github.com/JuanEstebanAG/PISTA-CMMS)
 
-**Plataforma de Indicadores y Seguimiento de Trazabilidad de Atenciones** — mi trabajo de grado.
-Aplicación web para el ciclo completo de las órdenes de mantenimiento biomédico: solicitud, asignación, ejecución y firma de recepción, con indicadores de **SLA, MTTR y cumplimiento por tecnólogo, equipo y servicio**, roles (administrador, coordinador, tecnólogo), versión móvil e informes descargables para coordinación.
+**Software de gestión de mantenimiento biomédico**, mi trabajo de grado, hoy **disponible para licenciamiento** a IPS y clínicas.
+Gestiona el ciclo completo de cada orden (solicitud, asignación, atención y **firma digital de recibido**) y calcula **SLA, MTTR, MTBF, reincidencia y desempeño por tecnólogo, equipo y servicio**. Incluye auditoría inmutable, informes en Excel, importación desde otros sistemas y versión móvil.
 
-`React` `Vite` `Node.js` `Express` `Zod` · *Código privado (software propio).*
+`React` `Node.js` `Express` `SQLite` · [**Ver capturas y planes →**](https://github.com/JuanEstebanAG/PISTA-CMMS)
 
 ---
 
@@ -73,6 +73,8 @@ Aplicación web para el ciclo completo de las órdenes de mantenimiento biomédi
 | [**BioControl-Lab**](https://github.com/JuanEstebanAG/BioControl-Lab) | Control aplicado a modelo muscular, ventilador, CPAP y motor DC | Python · python-control |
 | [**PhysioSim**](https://github.com/JuanEstebanAG/PhysioSim) | Simulación e identificación de sistemas fisiológicos | Python · SciPy |
 | [**FourierLab**](https://github.com/JuanEstebanAG/FourierLab) | Ecuación de calor, espectros de frecuencia y reconocimiento de voz | MATLAB · Python |
+| [**BioStats-MATLAB**](https://github.com/JuanEstebanAG/BioStats-MATLAB) | Estadística descriptiva, pruebas de hipótesis en voz de Parkinson y machine learning | MATLAB |
+| [**PyBio-UdeA**](https://github.com/JuanEstebanAG/PyBio-UdeA) | Informática I y II: Python, pandas, MySQL, MongoDB, PyQt5, OpenCV | Python |
 
 ---|---|---|
 | [**SGT_IPS**](https://github.com/JuanEstebanAG/SGT_IPS) | Sistema de Gestión Tecnológica para una IPS: equipos médicos, responsables y ubicaciones | Vue 3 · PHP · MySQL |
