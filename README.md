@@ -45,10 +45,36 @@ Aplicación web para el ciclo completo de las órdenes de mantenimiento biomédi
 
 ---
 
-### 📂 Otros proyectos
+### 📂 Proyectos
 
+#### 🩺 Dispositivos médicos y sistemas embebidos
 | Proyecto | Descripción | Stack |
 |---|---|---|
+| [**SpiroSense**](https://github.com/JuanEstebanAG/SpiroSense) | Espirómetro clínico con tubo Venturi impreso en 3D, sensor de presión diferencial y monitor web en vivo | ESP32-S3 · C++ · OpenSCAD |
+| [**NovaMed-NurseCall**](https://github.com/JuanEstebanAG/NovaMed-NurseCall) | Llamado de enfermería con control IR, ultrasonido, alertas por WebSocket y ThingSpeak | ESP32-S3 · C++ · HTML/JS |
+| [**SmartScale-ESP32**](https://github.com/JuanEstebanAG/SmartScale-ESP32) | Báscula de precisión con HX711, filtrado digital, calibración en NVS y servidor web | ESP32-S3 · C++ |
+| [**MedEmbedded-ESP32**](https://github.com/JuanEstebanAG/MedEmbedded-ESP32) | Bomba de infusión, prótesis con FreeRTOS, WiFi/BLE e integración con LabVIEW | ESP32-S3 · FreeRTOS · LabVIEW |
+| [**BioSensor-Labs**](https://github.com/JuanEstebanAG/BioSensor-Labs) | Laboratorios de sensores y bioinstrumentación: ADC, PWM, BLE, RemoteXY | ESP32-S3 · C++ |
+| [**Lab3_Sensores**](https://github.com/JuanEstebanAG/Lab3_Sensores) | Temperatura con LM35/DS18B20, API REST local, registro CSV y app móvil | ESP32 · C++ · Flutter |
+
+#### 💻 Software para salud
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| [**SGT_IPS**](https://github.com/JuanEstebanAG/SGT_IPS) | Gestión tecnológica de una IPS: equipos médicos, responsables y ubicaciones | Vue 3 · PHP · MySQL |
+| [**Proyecto LIME**](https://github.com/2jcortesj2/Proyecto-LIME) | Inventario de equipos biomédicos de la UdeA con mantenimientos, calibraciones y traslados | Django REST · Vue 3 · MySQL |
+| [**BioLab LIS**](https://github.com/JuanEstebanAG/Proyecto2Software) | Sistema de información de laboratorio clínico | Django · Vue 3 |
+| [**MediTech-Viewer**](https://github.com/JuanEstebanAG/MediTech-Viewer) | Visor de imágenes DICOM, señales .mat y CSV con arquitectura MVC | Python · PyQt5 · MySQL |
+| [**LiftSense**](https://github.com/jc-bioeng/LiftSense) | Análisis biomecánico de levantamientos con estimación de pose (MediaPipe) | Flutter · FastAPI · C++ |
+
+#### 📈 Señales, control y modelado
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| [**BioSignal-Lab**](https://github.com/JuanEstebanAG/BioSignal-Lab) | Procesamiento de ECG y EMG: filtrado, espectro, HRV, wavelets y arritmias | Python · NeuroKit2 · SciPy |
+| [**BioControl-Lab**](https://github.com/JuanEstebanAG/BioControl-Lab) | Control aplicado a modelo muscular, ventilador, CPAP y motor DC | Python · python-control |
+| [**PhysioSim**](https://github.com/JuanEstebanAG/PhysioSim) | Simulación e identificación de sistemas fisiológicos | Python · SciPy |
+| [**FourierLab**](https://github.com/JuanEstebanAG/FourierLab) | Ecuación de calor, espectros de frecuencia y reconocimiento de voz | MATLAB · Python |
+
+---|---|---|
 | [**SGT_IPS**](https://github.com/JuanEstebanAG/SGT_IPS) | Sistema de Gestión Tecnológica para una IPS: equipos médicos, responsables y ubicaciones | Vue 3 · PHP · MySQL |
 | [**Proyecto LIME**](https://github.com/2jcortesj2/Proyecto-LIME) | Inventario de equipos biomédicos de la UdeA con historial de mantenimientos, calibraciones y traslados | Django REST · Vue 3 · MySQL |
 | [**BioLab LIS**](https://github.com/JuanEstebanAG/Proyecto2Software) | Sistema de información de laboratorio clínico: pacientes, laboratoristas y perfil lipídico | Django · Vue 3 |
